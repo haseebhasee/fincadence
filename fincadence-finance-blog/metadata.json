@@ -1,0 +1,6 @@
+{
+  "name": "Fincadence Finance Blog",
+  "description": "A highly stylized, high-performance finance blogging platform for fincadence.com combining a dark cinematic aesthetic with financial authority.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
